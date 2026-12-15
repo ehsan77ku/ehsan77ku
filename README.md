@@ -13,9 +13,6 @@ A home-built flight controller and radio link for a foam flying wing: rate-PID s
 ###  Autonomous drone demonstrator for the DLR School Lab (university team project)
 Advanced Design Project at TU Darmstadt: indoor drones whose positions are estimated by a ceiling-mounted depth camera, with missions and a GUI that teach school students the basics of flight. Not public.
 
-###  Droneport transport robot (internship at EmQopter GmbH)
-Hardware of a ground robot that moves boxes at a droneport: omni wheels, LIDAR and IMU.
-
 ###  Rehabilitation exoskeletons (CARE Lab, Ferdowsi University of Mashhad)
 Mechanism design for exoskeletons: a planar torsional-spring mechanism for the ankle joint of the EXO robot, topology optimisation in Abaqus, and actuator control (CANopen, PID tuning in Simulink) for the hip exoskeleton HEXA, which was patented and won the Yazdanbakhsh Innovation Award.
 
